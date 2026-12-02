@@ -1,0 +1,13 @@
+# Configurare minimala Doxygen. Generare: doxygen Doxyfile  (sau build.cmd docs)
+PROJECT_NAME           = "Tic Tac Toe"
+PROJECT_BRIEF          = "Joc Tic Tac Toe in consola, scris in C++"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = GameEngine.hpp IRenderer.hpp Renderer.hpp Listener.hpp Move.hpp README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+OUTPUT_LANGUAGE        = Romanian
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+JAVADOC_AUTOBRIEF      = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
